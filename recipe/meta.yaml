@@ -49,6 +49,7 @@ test:
     - polsarpro.decompositions
     - polsarpro.io
     - polsarpro.physical_inversion
+    - polsarpro.polarisation
     - polsarpro.speckle_filters
   commands:
     - pip check
